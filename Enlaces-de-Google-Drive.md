@@ -1,7 +1,6 @@
 A continuación se indicarán los enlaces de solo lectura a todos los documentos entregables:
 
-E1. Documento de plan de proyecto.
-https://docs.google.com/document/d/1qqMNfj_T2Ho-kbqJzOPtntFWbGPw2s2Ha2j8AVQFX24/edit
+E1. [Documento plan de proyecto](https://docs.google.com/document/d/1qqMNfj_T2Ho-kbqJzOPtntFWbGPw2s2Ha2j8AVQFX24/edit).
 
 E2. Documento de requisitos.
 https://docs.google.com/document/d/1OdvP5kmnD3lw714ve37UQY73730GXQQIHHqDKjMhanM/edit
